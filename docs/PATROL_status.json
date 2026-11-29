@@ -1,10 +1,15 @@
 {
   "garagem": "PATROL",
-  "online": 11,
-  "offline": 0,
-  "last_update": "2026-11-28T23:57:45.422593-03:00",
+  "online": 10,
+  "offline": 1,
+  "last_update": "2026-11-29T00:27:45.415373-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/patrol/COMUNICAÇÕES_PATROL.html",
   "tgs_history": [
+    {
+      "data": "29/11/2026",
+      "count": 0,
+      "filename": "N/A"
+    },
     {
       "data": "28/11/2026",
       "count": 8,
@@ -154,11 +159,6 @@
       "data": "30/10/2026",
       "count": 9,
       "filename": "TGs_PATROL_20261030.txt"
-    },
-    {
-      "data": "29/10/2026",
-      "count": 13,
-      "filename": "TGs_PATROL_20261029.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.131.101",
       "status": "online",
-      "ultimo_ping": "28/11/2026 23:57:43",
+      "ultimo_ping": "29/11/2026 00:27:43",
       "ultima_alteracao": "28/11/2026 11:45:25",
       "detalhes": "HTTP 200 OK"
     }
