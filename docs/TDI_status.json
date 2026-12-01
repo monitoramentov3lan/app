@@ -2,7 +2,7 @@
   "garagem": "TDI",
   "online": 1,
   "offline": 0,
-  "last_update": "2026-12-01T14:36:33.204057-03:00",
+  "last_update": "2026-12-01T15:06:33.209280-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tdi/COMUNICAÇÕES_TDI.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.104.101",
       "status": "online",
-      "ultimo_ping": "01/12/2026 14:36:32",
+      "ultimo_ping": "01/12/2026 15:06:28",
       "ultima_alteracao": "01/12/2026 08:06:57",
       "detalhes": "HTTP 200 OK"
     }
