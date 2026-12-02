@@ -1,13 +1,18 @@
 {
   "garagem": "ESTRELA",
-  "online": 148,
-  "offline": 0,
-  "last_update": "2026-12-01T23:44:42.857076-03:00",
+  "online": 69,
+  "offline": 79,
+  "last_update": "2026-12-02T00:14:42.880563-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/estrela/COMUNICAÇÕES_ESTRELA.html",
   "tgs_history": [
     {
+      "data": "02/12/2026",
+      "count": 12,
+      "filename": "TGs_ESTRELA_20261202.txt"
+    },
+    {
       "data": "01/12/2026",
-      "count": 234,
+      "count": 240,
       "filename": "TGs_ESTRELA_20261201.txt"
     },
     {
@@ -154,11 +159,6 @@
       "data": "02/11/2026",
       "count": 115,
       "filename": "TGs_ESTRELA_20261102.txt"
-    },
-    {
-      "data": "01/11/2026",
-      "count": 103,
-      "filename": "TGs_ESTRELA_20261101.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.101.102",
       "status": "online",
-      "ultimo_ping": "01/12/2026 23:44:39",
+      "ultimo_ping": "02/12/2026 00:14:38",
       "ultima_alteracao": "19/11/2026 20:44:43",
       "detalhes": "HTTP 200 OK"
     },
@@ -174,7 +174,7 @@
       "nome": "antena2",
       "ip": "172.54.101.103",
       "status": "online",
-      "ultimo_ping": "01/12/2026 23:44:40",
+      "ultimo_ping": "02/12/2026 00:14:41",
       "ultima_alteracao": "19/11/2026 20:44:42",
       "detalhes": "HTTP 200 OK"
     },
@@ -182,7 +182,7 @@
       "nome": "antena3",
       "ip": "172.54.101.104",
       "status": "online",
-      "ultimo_ping": "01/12/2026 23:44:41",
+      "ultimo_ping": "02/12/2026 00:14:38",
       "ultima_alteracao": "19/11/2026 20:44:44",
       "detalhes": "HTTP 200 OK"
     },
@@ -190,7 +190,7 @@
       "nome": "antena5",
       "ip": "172.54.101.106",
       "status": "online",
-      "ultimo_ping": "01/12/2026 23:44:41",
+      "ultimo_ping": "02/12/2026 00:14:38",
       "ultima_alteracao": "27/11/2026 14:33:42",
       "detalhes": "HTTP 200 OK"
     },
@@ -198,7 +198,7 @@
       "nome": "antena6",
       "ip": "172.54.101.107",
       "status": "online",
-      "ultimo_ping": "01/12/2026 23:44:39",
+      "ultimo_ping": "02/12/2026 00:14:41",
       "ultima_alteracao": "30/11/2026 05:23:58",
       "detalhes": "HTTP 200 OK"
     },
@@ -206,7 +206,7 @@
       "nome": "antena7",
       "ip": "172.54.101.108",
       "status": "online",
-      "ultimo_ping": "01/12/2026 23:44:40",
+      "ultimo_ping": "02/12/2026 00:14:42",
       "ultima_alteracao": "30/11/2026 05:24:13",
       "detalhes": "HTTP 200 OK"
     }
