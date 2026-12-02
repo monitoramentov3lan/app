@@ -2,7 +2,7 @@
   "garagem": "UNIAO",
   "online": 1,
   "offline": 3,
-  "last_update": "2026-12-02T12:09:07.873163-03:00",
+  "last_update": "2026-12-02T12:39:07.877140-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/uniao/COMUNICAÇÕES_UNIAO.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.19.101",
       "status": "online",
-      "ultimo_ping": "02/12/2026 12:09:04",
+      "ultimo_ping": "02/12/2026 12:39:04",
       "ultima_alteracao": "01/12/2026 13:09:07",
       "detalhes": "HTTP 200 OK"
     }
