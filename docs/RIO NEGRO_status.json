@@ -1,10 +1,15 @@
 {
   "garagem": "RIO NEGRO",
-  "online": 17,
-  "offline": 0,
-  "last_update": "2026-12-01T23:59:13.262106-03:00",
+  "online": 14,
+  "offline": 3,
+  "last_update": "2026-12-02T00:29:13.261126-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/rio-negro/COMUNICAÇÕES_RIO NEGRO.html",
   "tgs_history": [
+    {
+      "data": "02/12/2026",
+      "count": 0,
+      "filename": "N/A"
+    },
     {
       "data": "01/12/2026",
       "count": 35,
@@ -154,11 +159,6 @@
       "data": "02/11/2026",
       "count": 18,
       "filename": "TGs_RIO_NEGRO_20261102.txt"
-    },
-    {
-      "data": "01/11/2026",
-      "count": 13,
-      "filename": "TGs_RIO_NEGRO_20261101.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.55.101",
       "status": "online",
-      "ultimo_ping": "01/12/2026 23:59:10",
+      "ultimo_ping": "02/12/2026 00:29:10",
       "ultima_alteracao": "01/12/2026 16:59:21",
       "detalhes": "HTTP 200 OK"
     }
