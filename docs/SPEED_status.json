@@ -1,13 +1,13 @@
 {
   "garagem": "SPEED",
-  "online": 43,
+  "online": 22,
   "offline": 0,
-  "last_update": "2026-12-02T22:27:10.545252-03:00",
+  "last_update": "2026-12-02T22:57:10.549284-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/speed/COMUNICAÇÕES_SPEED.html",
   "tgs_history": [
     {
       "data": "02/12/2026",
-      "count": 54,
+      "count": 56,
       "filename": "TGs_SPEED_20261202.txt"
     },
     {
@@ -165,10 +165,10 @@
     {
       "nome": "antena1",
       "ip": "172.54.22.101",
-      "status": "online",
-      "ultimo_ping": "02/12/2026 22:27:07",
-      "ultima_alteracao": "02/12/2026 22:17:59",
-      "detalhes": "HTTP 200 OK"
+      "status": "offline",
+      "ultimo_ping": "02/12/2026 22:57:04",
+      "ultima_alteracao": "02/12/2026 22:35:13",
+      "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.22.101', port=80): Read timed out. (read timeout"
     }
   ]
 }
