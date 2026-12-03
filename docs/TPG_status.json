@@ -1,8 +1,8 @@
 {
   "garagem": "TPG",
-  "online": 0,
-  "offline": 2,
-  "last_update": "2026-12-03T00:06:45.963290-03:00",
+  "online": 2,
+  "offline": 0,
+  "last_update": "2026-12-03T00:37:25.059282-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tpg/COMUNICAÇÕES_TPG.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.103.101",
       "status": "online",
-      "ultimo_ping": "03/12/2026 00:06:43",
+      "ultimo_ping": "03/12/2026 00:37:23",
       "ultima_alteracao": "02/12/2026 21:21:40",
       "detalhes": "HTTP 200 OK"
     }
