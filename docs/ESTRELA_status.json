@@ -2,12 +2,12 @@
   "garagem": "ESTRELA",
   "online": 147,
   "offline": 1,
-  "last_update": "2026-12-04T14:44:42.860692-03:00",
+  "last_update": "2026-12-04T15:29:42.562110-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/estrela/COMUNICAÇÕES_ESTRELA.html",
   "tgs_history": [
     {
       "data": "04/12/2026",
-      "count": 81,
+      "count": 86,
       "filename": "TGs_ESTRELA_20261204.txt"
     },
     {
@@ -166,48 +166,48 @@
       "nome": "antena1",
       "ip": "172.54.101.102",
       "status": "online",
-      "ultimo_ping": "04/12/2026 14:44:41",
-      "ultima_alteracao": "19/11/2026 20:44:43",
+      "ultimo_ping": "04/12/2026 15:29:40",
+      "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena2",
       "ip": "172.54.101.103",
       "status": "online",
-      "ultimo_ping": "04/12/2026 14:44:39",
-      "ultima_alteracao": "03/12/2026 17:06:36",
+      "ultimo_ping": "04/12/2026 15:29:40",
+      "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena3",
       "ip": "172.54.101.104",
       "status": "online",
-      "ultimo_ping": "04/12/2026 14:44:37",
-      "ultima_alteracao": "03/12/2026 17:07:01",
+      "ultimo_ping": "04/12/2026 15:29:40",
+      "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena5",
       "ip": "172.54.101.106",
       "status": "online",
-      "ultimo_ping": "04/12/2026 14:44:42",
-      "ultima_alteracao": "03/12/2026 21:40:17",
+      "ultimo_ping": "04/12/2026 15:29:40",
+      "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena6",
       "ip": "172.54.101.107",
       "status": "online",
-      "ultimo_ping": "04/12/2026 14:44:42",
-      "ultima_alteracao": "30/11/2026 05:23:58",
+      "ultimo_ping": "04/12/2026 15:29:42",
+      "ultima_alteracao": "04/12/2026 15:16:34",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena7",
       "ip": "172.54.101.108",
       "status": "online",
-      "ultimo_ping": "04/12/2026 14:44:42",
-      "ultima_alteracao": "30/11/2026 05:24:13",
+      "ultimo_ping": "04/12/2026 15:29:40",
+      "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     }
   ]
