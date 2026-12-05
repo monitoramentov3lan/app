@@ -1,10 +1,15 @@
 {
   "garagem": "ZURIQUE",
-  "online": 12,
-  "offline": 0,
-  "last_update": "2026-12-04T23:36:03.229692-03:00",
+  "online": 1,
+  "offline": 11,
+  "last_update": "2026-12-05T00:06:03.223891-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/zurique/COMUNICAÇÕES_ZURIQUE.html",
   "tgs_history": [
+    {
+      "data": "05/12/2026",
+      "count": 0,
+      "filename": "N/A"
+    },
     {
       "data": "04/12/2026",
       "count": 11,
@@ -154,11 +159,6 @@
       "data": "05/11/2026",
       "count": 15,
       "filename": "TGs_ZURIQUE_20261105.txt"
-    },
-    {
-      "data": "04/11/2026",
-      "count": 16,
-      "filename": "TGs_ZURIQUE_20261104.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.73.101",
       "status": "online",
-      "ultimo_ping": "04/12/2026 23:35:59",
+      "ultimo_ping": "05/12/2026 00:06:01",
       "ultima_alteracao": "01/12/2026 22:36:03",
       "detalhes": "HTTP 200 OK"
     }
