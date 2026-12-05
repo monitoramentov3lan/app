@@ -2,7 +2,7 @@
   "garagem": "ESTRELA",
   "online": 147,
   "offline": 1,
-  "last_update": "2026-12-05T04:59:42.567738-03:00",
+  "last_update": "2026-12-05T05:59:42.562993-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/estrela/COMUNICAÇÕES_ESTRELA.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.101.102",
       "status": "online",
-      "ultimo_ping": "05/12/2026 04:59:41",
+      "ultimo_ping": "05/12/2026 05:59:40",
       "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     },
@@ -174,7 +174,7 @@
       "nome": "antena2",
       "ip": "172.54.101.103",
       "status": "online",
-      "ultimo_ping": "05/12/2026 04:59:40",
+      "ultimo_ping": "05/12/2026 05:59:39",
       "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     },
@@ -182,7 +182,7 @@
       "nome": "antena3",
       "ip": "172.54.101.104",
       "status": "online",
-      "ultimo_ping": "05/12/2026 04:59:37",
+      "ultimo_ping": "05/12/2026 05:59:41",
       "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     },
@@ -190,7 +190,7 @@
       "nome": "antena5",
       "ip": "172.54.101.106",
       "status": "online",
-      "ultimo_ping": "05/12/2026 04:59:40",
+      "ultimo_ping": "05/12/2026 05:59:38",
       "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     },
@@ -198,7 +198,7 @@
       "nome": "antena6",
       "ip": "172.54.101.107",
       "status": "online",
-      "ultimo_ping": "05/12/2026 04:59:39",
+      "ultimo_ping": "05/12/2026 05:59:38",
       "ultima_alteracao": "04/12/2026 15:16:34",
       "detalhes": "HTTP 200 OK"
     },
@@ -206,7 +206,7 @@
       "nome": "antena7",
       "ip": "172.54.101.108",
       "status": "online",
-      "ultimo_ping": "05/12/2026 04:59:39",
+      "ultimo_ping": "05/12/2026 05:59:39",
       "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     }
