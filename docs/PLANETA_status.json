@@ -1,10 +1,15 @@
 {
   "garagem": "PLANETA",
-  "online": 3,
-  "offline": 0,
-  "last_update": "2026-12-05T23:35:21.324883-03:00",
+  "online": 1,
+  "offline": 2,
+  "last_update": "2026-12-06T00:05:21.316119-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/planeta/COMUNICAÇÕES_PLANETA.html",
   "tgs_history": [
+    {
+      "data": "06/12/2026",
+      "count": 0,
+      "filename": "N/A"
+    },
     {
       "data": "05/12/2026",
       "count": 2,
@@ -154,11 +159,6 @@
       "data": "06/11/2026",
       "count": 4,
       "filename": "TGs_PLANETA_20261106.txt"
-    },
-    {
-      "data": "05/11/2026",
-      "count": 7,
-      "filename": "TGs_PLANETA_20261105.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.67.101",
       "status": "online",
-      "ultimo_ping": "05/12/2026 23:35:17",
+      "ultimo_ping": "06/12/2026 00:05:19",
       "ultima_alteracao": "03/12/2026 19:49:06",
       "detalhes": "HTTP 200 OK"
     }
