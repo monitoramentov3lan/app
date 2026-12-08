@@ -1,8 +1,8 @@
 {
   "garagem": "SPEED",
-  "online": 43,
+  "online": 33,
   "offline": 0,
-  "last_update": "2026-12-08T19:58:05.734356-03:00",
+  "last_update": "2026-12-08T20:28:05.736259-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/speed/COMUNICAÇÕES_SPEED.html",
   "tgs_history": [
     {
@@ -166,9 +166,9 @@
       "nome": "antena1",
       "ip": "172.54.22.101",
       "status": "offline",
-      "ultimo_ping": "08/12/2026 19:58:05",
-      "ultima_alteracao": "08/12/2026 19:56:59",
-      "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.22.101', port=80): Read timed out. (read timeout"
+      "ultimo_ping": "08/12/2026 20:28:02",
+      "ultima_alteracao": "08/12/2026 20:27:17",
+      "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.22.101', port=80): Max retries exceeded with url"
     }
   ]
 }
