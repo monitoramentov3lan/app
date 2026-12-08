@@ -2,7 +2,7 @@
   "garagem": "ZURIQUE",
   "online": 12,
   "offline": 0,
-  "last_update": "2026-12-08T09:28:13.423111-03:00",
+  "last_update": "2026-12-08T09:58:13.429888-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/zurique/COMUNICAÇÕES_ZURIQUE.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.73.101",
       "status": "online",
-      "ultimo_ping": "08/12/2026 09:28:12",
+      "ultimo_ping": "08/12/2026 09:58:12",
       "ultima_alteracao": "05/12/2026 11:58:13",
       "detalhes": "HTTP 200 OK"
     }
