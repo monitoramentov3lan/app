@@ -1,10 +1,15 @@
 {
   "garagem": "MATOS",
-  "online": 38,
-  "offline": 0,
-  "last_update": "2026-12-08T23:49:43.091970-03:00",
+  "online": 28,
+  "offline": 12,
+  "last_update": "2026-12-09T00:19:05.706388-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/matos/COMUNICAÇÕES_MATOS.html",
   "tgs_history": [
+    {
+      "data": "09/12/2026",
+      "count": 0,
+      "filename": "N/A"
+    },
     {
       "data": "08/12/2026",
       "count": 32,
@@ -154,11 +159,6 @@
       "data": "09/11/2026",
       "count": 76,
       "filename": "TGs_MATOS_20261109.txt"
-    },
-    {
-      "data": "08/11/2026",
-      "count": 36,
-      "filename": "TGs_MATOS_20261108.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.136.101",
       "status": "offline",
-      "ultimo_ping": "08/12/2026 23:49:41",
+      "ultimo_ping": "09/12/2026 00:18:56",
       "ultima_alteracao": "10/11/2026 17:18:59",
       "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.136.101', port=80): Read timed out. (read timeou"
     },
@@ -174,7 +174,7 @@
       "nome": "antena2",
       "ip": "172.54.136.102",
       "status": "online",
-      "ultimo_ping": "08/12/2026 23:49:39",
+      "ultimo_ping": "09/12/2026 00:19:01",
       "ultima_alteracao": "10/11/2026 17:18:53",
       "detalhes": "HTTP 200 OK"
     }
