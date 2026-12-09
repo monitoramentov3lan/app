@@ -1,14 +1,14 @@
 {
   "garagem": "SPEED",
-  "online": 0,
+  "online": 7,
   "offline": 0,
-  "last_update": "2026-12-09T09:46:07.667199-03:00",
+  "last_update": "2026-12-09T10:15:18.610453-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/speed/COMUNICAÇÕES_SPEED.html",
   "tgs_history": [
     {
       "data": "09/12/2026",
-      "count": 0,
-      "filename": "N/A"
+      "count": 3,
+      "filename": "TGs_SPEED_20261209.txt"
     },
     {
       "data": "08/12/2026",
@@ -165,10 +165,10 @@
     {
       "nome": "antena1",
       "ip": "172.54.22.101",
-      "status": "offline",
-      "ultimo_ping": "09/12/2026 09:45:54",
-      "ultima_alteracao": "09/12/2026 09:45:04",
-      "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.22.101', port=80): Max retries exceeded with url"
+      "status": "online",
+      "ultimo_ping": "09/12/2026 10:15:15",
+      "ultima_alteracao": "09/12/2026 09:51:17",
+      "detalhes": "HTTP 200 OK"
     }
   ]
 }
