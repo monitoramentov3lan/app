@@ -1,8 +1,8 @@
 {
   "garagem": "ESTRELA",
-  "online": 144,
+  "online": 143,
   "offline": 1,
-  "last_update": "2026-12-09T12:00:31.471738-03:00",
+  "last_update": "2026-12-09T12:30:39.895975-03:00",
   "panel_url": "ERRO_PUBLICACAO",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.101.102",
       "status": "online",
-      "ultimo_ping": "09/12/2026 12:00:31",
+      "ultimo_ping": "09/12/2026 12:30:38",
       "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     },
@@ -174,15 +174,15 @@
       "nome": "antena2",
       "ip": "172.54.101.103",
       "status": "online",
-      "ultimo_ping": "09/12/2026 12:00:29",
-      "ultima_alteracao": "04/12/2026 14:59:42",
+      "ultimo_ping": "09/12/2026 12:30:38",
+      "ultima_alteracao": "09/12/2026 12:27:10",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena3",
       "ip": "172.54.101.104",
       "status": "online",
-      "ultimo_ping": "09/12/2026 12:00:30",
+      "ultimo_ping": "09/12/2026 12:30:37",
       "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     },
@@ -190,7 +190,7 @@
       "nome": "antena5",
       "ip": "172.54.101.106",
       "status": "online",
-      "ultimo_ping": "09/12/2026 12:00:26",
+      "ultimo_ping": "09/12/2026 12:30:38",
       "ultima_alteracao": "08/12/2026 14:45:13",
       "detalhes": "HTTP 200 OK"
     },
@@ -198,7 +198,7 @@
       "nome": "antena6",
       "ip": "172.54.101.107",
       "status": "online",
-      "ultimo_ping": "09/12/2026 12:00:29",
+      "ultimo_ping": "09/12/2026 12:30:36",
       "ultima_alteracao": "04/12/2026 15:16:34",
       "detalhes": "HTTP 200 OK"
     },
@@ -206,7 +206,7 @@
       "nome": "antena7",
       "ip": "172.54.101.108",
       "status": "online",
-      "ultimo_ping": "09/12/2026 12:00:31",
+      "ultimo_ping": "09/12/2026 12:30:38",
       "ultima_alteracao": "04/12/2026 14:59:42",
       "detalhes": "HTTP 200 OK"
     }
