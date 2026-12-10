@@ -1,8 +1,8 @@
 {
   "garagem": "GLV",
-  "online": 3,
-  "offline": 3,
-  "last_update": "2026-12-10T00:19:26.669073-03:00",
+  "online": 6,
+  "offline": 0,
+  "last_update": "2026-12-10T00:49:53.872737-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/GLV/COMUNICAÇÕES_GLV.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.17.253",
       "status": "online",
-      "ultimo_ping": "10/12/2026 00:19:26",
+      "ultimo_ping": "10/12/2026 00:49:49",
       "ultima_alteracao": "30/11/2026 11:49:04",
       "detalhes": "HTTP 200 OK"
     }
