@@ -1,13 +1,13 @@
 {
   "garagem": "SPEED",
-  "online": 36,
+  "online": 40,
   "offline": 0,
-  "last_update": "2026-12-09T23:18:54.784192-03:00",
+  "last_update": "2026-12-09T23:48:54.774717-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/speed/COMUNICAÇÕES_SPEED.html",
   "tgs_history": [
     {
       "data": "09/12/2026",
-      "count": 80,
+      "count": 96,
       "filename": "TGs_SPEED_20261209.txt"
     },
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.22.101",
       "status": "online",
-      "ultimo_ping": "09/12/2026 23:18:52",
+      "ultimo_ping": "09/12/2026 23:48:50",
       "ultima_alteracao": "09/12/2026 19:32:33",
       "detalhes": "HTTP 200 OK"
     }
