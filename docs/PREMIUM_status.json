@@ -1,8 +1,8 @@
 {
   "garagem": "PREMIUM",
-  "online": 58,
+  "online": 59,
   "offline": 3,
-  "last_update": "2026-12-11T03:53:46.295152-03:00",
+  "last_update": "2026-12-11T04:23:46.295133-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/premium/COMUNICAÇÕES_PREMIUM.html",
   "tgs_history": [
     {
@@ -166,8 +166,8 @@
       "nome": "antena1",
       "ip": "172.54.81.101",
       "status": "online",
-      "ultimo_ping": "11/12/2026 03:53:43",
-      "ultima_alteracao": "11/12/2026 03:50:54",
+      "ultimo_ping": "11/12/2026 04:23:46",
+      "ultima_alteracao": "11/12/2026 04:01:30",
       "detalhes": "HTTP 200 OK"
     }
   ]
