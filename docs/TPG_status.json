@@ -1,13 +1,18 @@
 {
   "garagem": "TPG",
-  "online": 2,
-  "offline": 0,
-  "last_update": "2026-12-11T23:36:35.502434-03:00",
+  "online": 0,
+  "offline": 2,
+  "last_update": "2026-12-12T00:06:35.497882-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tpg/COMUNICAÇÕES_TPG.html",
   "tgs_history": [
     {
+      "data": "12/12/2026",
+      "count": 0,
+      "filename": "N/A"
+    },
+    {
       "data": "11/12/2026",
-      "count": 3,
+      "count": 4,
       "filename": "TGs_TPG_20261211.txt"
     },
     {
@@ -154,11 +159,6 @@
       "data": "12/11/2026",
       "count": 6,
       "filename": "TGs_TPG_20261112.txt"
-    },
-    {
-      "data": "11/11/2026",
-      "count": 5,
-      "filename": "TGs_TPG_20261111.txt"
     }
   ],
   "antenas": [
@@ -166,8 +166,8 @@
       "nome": "antena1",
       "ip": "172.54.103.101",
       "status": "offline",
-      "ultimo_ping": "11/12/2026 23:36:28",
-      "ultima_alteracao": "11/12/2026 23:26:02",
+      "ultimo_ping": "12/12/2026 00:06:34",
+      "ultima_alteracao": "12/12/2026 00:03:44",
       "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.103.101', port=80): Read timed out. (read timeou"
     }
   ]
