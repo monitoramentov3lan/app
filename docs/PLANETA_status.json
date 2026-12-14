@@ -1,8 +1,8 @@
 {
   "garagem": "PLANETA",
-  "online": 2,
-  "offline": 1,
-  "last_update": "2026-12-14T00:17:13.752929-03:00",
+  "online": 3,
+  "offline": 0,
+  "last_update": "2026-12-14T00:47:13.137327-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/planeta/COMUNICAÇÕES_PLANETA.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.67.101",
       "status": "online",
-      "ultimo_ping": "14/12/2026 00:17:09",
+      "ultimo_ping": "14/12/2026 00:47:12",
       "ultima_alteracao": "09/12/2026 21:46:24",
       "detalhes": "HTTP 200 OK"
     }
