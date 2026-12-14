@@ -1,10 +1,15 @@
 {
   "garagem": "PRIMOR",
-  "online": 150,
-  "offline": 5,
-  "last_update": "2026-12-13T23:41:59.109228-03:00",
+  "online": 48,
+  "offline": 111,
+  "last_update": "2026-12-14T00:11:59.098493-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/primor/COMUNICAÇÕES_PRIMOR.html",
   "tgs_history": [
+    {
+      "data": "14/12/2026",
+      "count": 3,
+      "filename": "TGs_PRIMOR_20261214.txt"
+    },
     {
       "data": "13/12/2026",
       "count": 100,
@@ -154,11 +159,6 @@
       "data": "14/11/2026",
       "count": 155,
       "filename": "TGs_PRIMOR_20261114.txt"
-    },
-    {
-      "data": "13/11/2026",
-      "count": 277,
-      "filename": "TGs_PRIMOR_20261113.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.140.235",
       "status": "online",
-      "ultimo_ping": "13/12/2026 23:41:58",
+      "ultimo_ping": "14/12/2026 00:11:54",
       "ultima_alteracao": "26/11/2026 08:11:59",
       "detalhes": "HTTP 200 OK"
     },
@@ -174,7 +174,7 @@
       "nome": "antena2",
       "ip": "172.54.140.236",
       "status": "online",
-      "ultimo_ping": "13/12/2026 23:41:58",
+      "ultimo_ping": "14/12/2026 00:11:57",
       "ultima_alteracao": "13/12/2026 18:19:13",
       "detalhes": "HTTP 200 OK"
     },
@@ -182,7 +182,7 @@
       "nome": "antena3",
       "ip": "172.54.140.237",
       "status": "online",
-      "ultimo_ping": "13/12/2026 23:41:58",
+      "ultimo_ping": "14/12/2026 00:11:56",
       "ultima_alteracao": "26/11/2026 08:11:59",
       "detalhes": "HTTP 200 OK"
     },
@@ -190,7 +190,7 @@
       "nome": "antena4",
       "ip": "172.54.140.238",
       "status": "online",
-      "ultimo_ping": "13/12/2026 23:41:58",
+      "ultimo_ping": "14/12/2026 00:11:56",
       "ultima_alteracao": "13/12/2026 18:19:13",
       "detalhes": "HTTP 200 OK"
     },
@@ -198,7 +198,7 @@
       "nome": "antena5",
       "ip": "172.54.140.239",
       "status": "offline",
-      "ultimo_ping": "13/12/2026 23:41:56",
+      "ultimo_ping": "14/12/2026 00:11:58",
       "ultima_alteracao": "09/12/2026 12:27:10",
       "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.140.239', port=80): Max retries exceeded with ur"
     },
@@ -206,7 +206,7 @@
       "nome": "antena6",
       "ip": "172.54.140.240",
       "status": "online",
-      "ultimo_ping": "13/12/2026 23:41:58",
+      "ultimo_ping": "14/12/2026 00:11:57",
       "ultima_alteracao": "26/11/2026 08:11:59",
       "detalhes": "HTTP 200 OK"
     }
