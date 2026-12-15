@@ -2,7 +2,7 @@
   "garagem": "TCM-RAPOSA",
   "online": 27,
   "offline": 6,
-  "last_update": "2026-12-15T01:11:33.149850-03:00",
+  "last_update": "2026-12-15T01:41:33.149221-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tcm-raposa/COMUNICAÇÕES_TCM-RAPOSA.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.140.249",
       "status": "online",
-      "ultimo_ping": "15/12/2026 01:11:28",
+      "ultimo_ping": "15/12/2026 01:41:28",
       "ultima_alteracao": "13/12/2026 20:11:36",
       "detalhes": "HTTP 200 OK"
     }
