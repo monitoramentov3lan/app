@@ -1,8 +1,8 @@
 {
   "garagem": "TCM-RIBAMAR",
   "online": 0,
-  "offline": 38,
-  "last_update": "2026-12-15T16:04:19.745202-03:00",
+  "offline": 37,
+  "last_update": "2026-12-15T18:15:29.819101-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tcm-ribamar/COMUNICAÇÕES_TCM-RIBAMAR.html",
   "tgs_history": [
     {
@@ -166,8 +166,8 @@
       "nome": "antena1",
       "ip": "172.54.140.250",
       "status": "offline",
-      "ultimo_ping": "15/12/2026 16:04:17",
-      "ultima_alteracao": "15/12/2026 15:34:24",
+      "ultimo_ping": "15/12/2026 18:15:29",
+      "ultima_alteracao": "15/12/2026 17:45:34",
       "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.140.250', port=80): Max retries exceeded with ur"
     }
   ]
