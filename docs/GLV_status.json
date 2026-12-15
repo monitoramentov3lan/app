@@ -1,10 +1,15 @@
 {
   "garagem": "GLV",
-  "online": 6,
-  "offline": 0,
-  "last_update": "2026-12-14T23:40:56.534421-03:00",
+  "online": 1,
+  "offline": 5,
+  "last_update": "2026-12-15T00:10:56.538755-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/GLV/COMUNICAÇÕES_GLV.html",
   "tgs_history": [
+    {
+      "data": "15/12/2026",
+      "count": 0,
+      "filename": "N/A"
+    },
     {
       "data": "14/12/2026",
       "count": 10,
@@ -154,11 +159,6 @@
       "data": "15/11/2026",
       "count": 4,
       "filename": "TGs_GLV_20261115.txt"
-    },
-    {
-      "data": "14/11/2026",
-      "count": 4,
-      "filename": "TGs_GLV_20261114.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.17.253",
       "status": "online",
-      "ultimo_ping": "14/12/2026 23:40:54",
+      "ultimo_ping": "15/12/2026 00:10:51",
       "ultima_alteracao": "13/12/2026 11:40:56",
       "detalhes": "HTTP 200 OK"
     }
