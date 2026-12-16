@@ -1,13 +1,13 @@
 {
   "garagem": "RATRANS",
-  "online": 76,
+  "online": 77,
   "offline": 3,
-  "last_update": "2026-12-16T14:31:00.092616-03:00",
+  "last_update": "2026-12-16T15:31:51.132815-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/ratrans/COMUNICAÇÕES_RATRANS.html",
   "tgs_history": [
     {
       "data": "16/12/2026",
-      "count": 34,
+      "count": 35,
       "filename": "TGs_RATRANS_20261216.txt"
     },
     {
