@@ -2,7 +2,7 @@
   "garagem": "PATROL",
   "online": 10,
   "offline": 0,
-  "last_update": "2026-12-17T12:39:27.251126-03:00",
+  "last_update": "2026-12-17T13:09:27.262395-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/patrol/COMUNICAÇÕES_PATROL.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.131.101",
       "status": "online",
-      "ultimo_ping": "17/12/2026 12:39:23",
+      "ultimo_ping": "17/12/2026 13:09:24",
       "ultima_alteracao": "13/12/2026 18:09:27",
       "detalhes": "HTTP 200 OK"
     }
