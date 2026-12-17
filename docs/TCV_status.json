@@ -2,7 +2,7 @@
   "garagem": "TCV",
   "online": 3,
   "offline": 0,
-  "last_update": "2026-12-17T08:47:45.590654-03:00",
+  "last_update": "2026-12-17T09:18:22.881674-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tcv/COMUNICAÇÕES_TCV.html",
   "tgs_history": [
     {
@@ -165,16 +165,16 @@
     {
       "nome": "antena1",
       "ip": "172.54.141.101",
-      "status": "online",
-      "ultimo_ping": "17/12/2026 08:47:45",
-      "ultima_alteracao": "17/12/2026 03:17:56",
-      "detalhes": "HTTP 200 OK"
+      "status": "offline",
+      "ultimo_ping": "17/12/2026 09:18:18",
+      "ultima_alteracao": "17/12/2026 09:18:18",
+      "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.141.101', port=80): Max retries exceeded with ur"
     },
     {
       "nome": "antena2",
       "ip": "172.54.141.102",
       "status": "online",
-      "ultimo_ping": "17/12/2026 08:47:41",
+      "ultimo_ping": "17/12/2026 09:18:18",
       "ultima_alteracao": "17/12/2026 05:58:20",
       "detalhes": "HTTP 200 OK"
     }
