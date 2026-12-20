@@ -2,9 +2,14 @@
   "garagem": "TSC",
   "online": 2,
   "offline": 0,
-  "last_update": "2026-12-19T23:56:09.452727-03:00",
+  "last_update": "2026-12-20T00:26:09.464081-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tsc/COMUNICAÇÕES_TSC.html",
   "tgs_history": [
+    {
+      "data": "20/12/2026",
+      "count": 0,
+      "filename": "N/A"
+    },
     {
       "data": "19/12/2026",
       "count": 4,
@@ -154,11 +159,6 @@
       "data": "20/11/2026",
       "count": 3,
       "filename": "TGs_TSC_20261120.txt"
-    },
-    {
-      "data": "19/11/2026",
-      "count": 5,
-      "filename": "TGs_TSC_20261119.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.133.101",
       "status": "online",
-      "ultimo_ping": "19/12/2026 23:56:06",
+      "ultimo_ping": "20/12/2026 00:26:05",
       "ultima_alteracao": "13/12/2026 16:25:14",
       "detalhes": "HTTP 200 OK"
     }
