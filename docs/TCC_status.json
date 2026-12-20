@@ -2,7 +2,7 @@
   "garagem": "TCC",
   "online": 2,
   "offline": 0,
-  "last_update": "2026-12-20T02:47:57.727893-03:00",
+  "last_update": "2026-12-20T03:17:57.734567-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tcc/COMUNICAÇÕES_TCC.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.203.101",
       "status": "online",
-      "ultimo_ping": "20/12/2026 02:47:55",
+      "ultimo_ping": "20/12/2026 03:17:55",
       "ultima_alteracao": "16/12/2026 17:17:57",
       "detalhes": "HTTP 200 OK"
     }
