@@ -2,7 +2,7 @@
   "garagem": "TCM-RIBAMAR",
   "online": 32,
   "offline": 4,
-  "last_update": "2026-12-21T14:57:36.597125-03:00",
+  "last_update": "2026-12-21T15:27:36.605369-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tcm-ribamar/COMUNICAÇÕES_TCM-RIBAMAR.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.140.250",
       "status": "online",
-      "ultimo_ping": "21/12/2026 14:57:32",
+      "ultimo_ping": "21/12/2026 15:27:36",
       "ultima_alteracao": "21/12/2026 14:27:36",
       "detalhes": "HTTP 200 OK"
     }
