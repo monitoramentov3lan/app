@@ -1,10 +1,15 @@
 {
   "garagem": "INOVARE",
-  "online": 45,
-  "offline": 0,
-  "last_update": "2026-12-22T23:57:06.479984-03:00",
+  "online": 34,
+  "offline": 11,
+  "last_update": "2026-12-23T00:27:06.491732-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/inovare/COMUNICAÇÕES_INOVARE.html",
   "tgs_history": [
+    {
+      "data": "23/12/2026",
+      "count": 4,
+      "filename": "TGs_INOVARE_20261223.txt"
+    },
     {
       "data": "22/12/2026",
       "count": 69,
@@ -154,11 +159,6 @@
       "data": "23/11/2026",
       "count": 72,
       "filename": "TGs_INOVARE_20261123.txt"
-    },
-    {
-      "data": "22/11/2026",
-      "count": 39,
-      "filename": "TGs_INOVARE_20261122.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.11.101",
       "status": "online",
-      "ultimo_ping": "22/12/2026 23:57:01",
+      "ultimo_ping": "23/12/2026 00:27:01",
       "ultima_alteracao": "22/12/2026 07:01:53",
       "detalhes": "HTTP 200 OK"
     },
@@ -174,7 +174,7 @@
       "nome": "antena2",
       "ip": "172.54.11.102",
       "status": "online",
-      "ultimo_ping": "22/12/2026 23:57:01",
+      "ultimo_ping": "23/12/2026 00:27:01",
       "ultima_alteracao": "22/12/2026 07:01:51",
       "detalhes": "HTTP 200 OK"
     }
