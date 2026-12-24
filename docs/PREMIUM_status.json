@@ -2,13 +2,13 @@
   "garagem": "PREMIUM",
   "online": 60,
   "offline": 2,
-  "last_update": "2026-12-24T08:35:06.642418-03:00",
+  "last_update": "2026-12-24T09:05:07.483468-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/premium/COMUNICAÇÕES_PREMIUM.html",
   "tgs_history": [
     {
       "data": "24/12/2026",
-      "count": 0,
-      "filename": "N/A"
+      "count": 2,
+      "filename": "TGs_PREMIUM_20261224.txt"
     },
     {
       "data": "23/12/2026",
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.81.101",
       "status": "offline",
-      "ultimo_ping": "24/12/2026 08:35:01",
+      "ultimo_ping": "24/12/2026 09:05:06",
       "ultima_alteracao": "23/12/2026 03:28:18",
       "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.81.101', port=80): Max retries exceeded with url"
     }
