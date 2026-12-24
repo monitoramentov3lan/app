@@ -1,13 +1,13 @@
 {
   "garagem": "PRIMOR",
-  "online": 151,
+  "online": 154,
   "offline": 8,
-  "last_update": "2026-12-24T17:11:59.107840-03:00",
+  "last_update": "2026-12-24T17:41:59.106787-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/primor/COMUNICAÇÕES_PRIMOR.html",
   "tgs_history": [
     {
       "data": "24/12/2026",
-      "count": 51,
+      "count": 53,
       "filename": "TGs_PRIMOR_20261224.txt"
     },
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.140.235",
       "status": "online",
-      "ultimo_ping": "24/12/2026 17:11:54",
+      "ultimo_ping": "24/12/2026 17:41:58",
       "ultima_alteracao": "26/11/2026 08:11:59",
       "detalhes": "HTTP 200 OK"
     },
@@ -174,7 +174,7 @@
       "nome": "antena2",
       "ip": "172.54.140.236",
       "status": "offline",
-      "ultimo_ping": "24/12/2026 17:11:52",
+      "ultimo_ping": "24/12/2026 17:41:50",
       "ultima_alteracao": "24/12/2026 07:12:28",
       "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.140.236', port=80): Max retries exceeded with ur"
     },
@@ -182,7 +182,7 @@
       "nome": "antena3",
       "ip": "172.54.140.237",
       "status": "online",
-      "ultimo_ping": "24/12/2026 17:11:55",
+      "ultimo_ping": "24/12/2026 17:41:56",
       "ultima_alteracao": "26/11/2026 08:11:59",
       "detalhes": "HTTP 200 OK"
     },
@@ -190,7 +190,7 @@
       "nome": "antena4",
       "ip": "172.54.140.238",
       "status": "offline",
-      "ultimo_ping": "24/12/2026 17:11:52",
+      "ultimo_ping": "24/12/2026 17:41:50",
       "ultima_alteracao": "24/12/2026 07:12:27",
       "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.140.238', port=80): Max retries exceeded with ur"
     },
@@ -198,7 +198,7 @@
       "nome": "antena5",
       "ip": "172.54.140.239",
       "status": "offline",
-      "ultimo_ping": "24/12/2026 17:11:53",
+      "ultimo_ping": "24/12/2026 17:41:51",
       "ultima_alteracao": "09/12/2026 12:27:10",
       "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.140.239', port=80): Max retries exceeded with ur"
     },
@@ -206,7 +206,7 @@
       "nome": "antena6",
       "ip": "172.54.140.240",
       "status": "online",
-      "ultimo_ping": "24/12/2026 17:11:55",
+      "ultimo_ping": "24/12/2026 17:41:56",
       "ultima_alteracao": "26/11/2026 08:11:59",
       "detalhes": "HTTP 200 OK"
     }
