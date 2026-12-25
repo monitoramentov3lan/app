@@ -1,10 +1,15 @@
 {
   "garagem": "TCC",
-  "online": 2,
-  "offline": 0,
-  "last_update": "2026-12-24T23:48:47.049820-03:00",
+  "online": 1,
+  "offline": 1,
+  "last_update": "2026-12-25T00:17:57.724775-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tcc/COMUNICAÇÕES_TCC.html",
   "tgs_history": [
+    {
+      "data": "25/12/2026",
+      "count": 0,
+      "filename": "N/A"
+    },
     {
       "data": "24/12/2026",
       "count": 8,
@@ -154,11 +159,6 @@
       "data": "25/11/2026",
       "count": 8,
       "filename": "TGs_TCC_20261125.txt"
-    },
-    {
-      "data": "24/11/2026",
-      "count": 8,
-      "filename": "TGs_TCC_20261124.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.203.101",
       "status": "online",
-      "ultimo_ping": "24/12/2026 23:48:42",
+      "ultimo_ping": "25/12/2026 00:17:56",
       "ultima_alteracao": "16/12/2026 17:17:57",
       "detalhes": "HTTP 200 OK"
     }
