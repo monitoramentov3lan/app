@@ -1,8 +1,8 @@
 {
   "garagem": "TAGUATUR",
-  "online": 53,
+  "online": 52,
   "offline": 1,
-  "last_update": "2026-12-25T18:23:10.685693-03:00",
+  "last_update": "2026-12-25T18:52:13.678392-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/taguatur/COMUNICAÇÕES_TAGUATUR.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.35.101",
       "status": "offline",
-      "ultimo_ping": "25/12/2026 18:23:05",
+      "ultimo_ping": "25/12/2026 18:52:08",
       "ultima_alteracao": "25/12/2026 12:22:15",
       "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.35.101', port=80): Max retries exceeded with url"
     },
@@ -174,15 +174,15 @@
       "nome": "antena2",
       "ip": "172.54.35.102",
       "status": "online",
-      "ultimo_ping": "25/12/2026 18:23:08",
-      "ultima_alteracao": "25/12/2026 12:22:13",
+      "ultimo_ping": "25/12/2026 18:52:12",
+      "ultima_alteracao": "25/12/2026 18:33:05",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena3",
       "ip": "172.54.35.103",
       "status": "online",
-      "ultimo_ping": "25/12/2026 18:23:08",
+      "ultimo_ping": "25/12/2026 18:52:09",
       "ultima_alteracao": "25/12/2026 12:22:13",
       "detalhes": "HTTP 200 OK"
     },
@@ -190,7 +190,7 @@
       "nome": "antena4",
       "ip": "172.54.35.104",
       "status": "online",
-      "ultimo_ping": "25/12/2026 18:23:07",
+      "ultimo_ping": "25/12/2026 18:52:13",
       "ultima_alteracao": "25/12/2026 12:22:13",
       "detalhes": "HTTP 200 OK"
     }
