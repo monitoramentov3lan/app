@@ -1,10 +1,15 @@
 {
   "garagem": "UNIAO",
-  "online": 3,
-  "offline": 1,
-  "last_update": "2026-12-25T23:41:32.316656-03:00",
+  "online": 1,
+  "offline": 3,
+  "last_update": "2026-12-26T00:11:32.310319-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/uniao/COMUNICAÇÕES_UNIAO.html",
   "tgs_history": [
+    {
+      "data": "26/12/2026",
+      "count": 0,
+      "filename": "N/A"
+    },
     {
       "data": "25/12/2026",
       "count": 0,
@@ -154,11 +159,6 @@
       "data": "26/11/2026",
       "count": 5,
       "filename": "TGs_UNIAO_20261126.txt"
-    },
-    {
-      "data": "25/11/2026",
-      "count": 4,
-      "filename": "TGs_UNIAO_20261125.txt"
     }
   ],
   "antenas": [
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.19.101",
       "status": "online",
-      "ultimo_ping": "25/12/2026 23:41:31",
+      "ultimo_ping": "26/12/2026 00:11:29",
       "ultima_alteracao": "25/12/2026 17:41:32",
       "detalhes": "HTTP 200 OK"
     }
