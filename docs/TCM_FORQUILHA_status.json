@@ -1,13 +1,13 @@
 {
   "garagem": "TCM_FORQUILHA",
-  "online": 125,
+  "online": 122,
   "offline": 6,
-  "last_update": "2026-12-28T22:07:56.206949-03:00",
+  "last_update": "2026-12-28T22:37:56.215327-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tcm-forquilha/COMUNICAÇÕES_TCM_FORQUILHA.html",
   "tgs_history": [
     {
       "data": "28/12/2026",
-      "count": 147,
+      "count": 161,
       "filename": "TGs_TCM_FORQUILHA_20261228.txt"
     },
     {
@@ -166,57 +166,57 @@
       "nome": "antena1",
       "ip": "172.54.140.241",
       "status": "online",
-      "ultimo_ping": "28/12/2026 22:07:51",
-      "ultima_alteracao": "16/11/2026 16:37:56",
+      "ultimo_ping": "28/12/2026 22:37:56",
+      "ultima_alteracao": "28/12/2026 22:16:47",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena2",
       "ip": "172.54.140.242",
       "status": "online",
-      "ultimo_ping": "28/12/2026 22:07:55",
-      "ultima_alteracao": "16/11/2026 16:37:56",
+      "ultimo_ping": "28/12/2026 22:37:55",
+      "ultima_alteracao": "28/12/2026 22:16:47",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena3",
       "ip": "172.54.140.243",
       "status": "online",
-      "ultimo_ping": "28/12/2026 22:07:55",
-      "ultima_alteracao": "16/11/2026 16:37:56",
+      "ultimo_ping": "28/12/2026 22:37:53",
+      "ultima_alteracao": "28/12/2026 22:16:47",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena4",
       "ip": "172.54.140.244",
       "status": "online",
-      "ultimo_ping": "28/12/2026 22:07:52",
-      "ultima_alteracao": "16/11/2026 16:37:56",
+      "ultimo_ping": "28/12/2026 22:37:54",
+      "ultima_alteracao": "28/12/2026 22:16:48",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena5",
       "ip": "172.54.140.245",
       "status": "online",
-      "ultimo_ping": "28/12/2026 22:07:55",
-      "ultima_alteracao": "03/12/2026 09:43:54",
+      "ultimo_ping": "28/12/2026 22:37:52",
+      "ultima_alteracao": "28/12/2026 22:17:14",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena6",
       "ip": "172.54.140.246",
       "status": "online",
-      "ultimo_ping": "28/12/2026 22:07:51",
-      "ultima_alteracao": "16/11/2026 16:37:56",
+      "ultimo_ping": "28/12/2026 22:37:53",
+      "ultima_alteracao": "28/12/2026 22:16:47",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena7",
       "ip": "172.54.140.247",
-      "status": "online",
-      "ultimo_ping": "28/12/2026 22:07:55",
-      "ultima_alteracao": "16/11/2026 16:37:56",
-      "detalhes": "HTTP 200 OK"
+      "status": "offline",
+      "ultimo_ping": "28/12/2026 22:37:49",
+      "ultima_alteracao": "28/12/2026 22:14:35",
+      "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.140.247', port=80): Max retries exceeded with ur"
     }
   ]
 }
