@@ -1,13 +1,18 @@
 {
   "garagem": "TAGUATUR",
-  "online": 54,
+  "online": 53,
   "offline": 0,
-  "last_update": "2026-12-28T21:52:13.671108-03:00",
+  "last_update": "2026-12-29T08:40:56.990464-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/taguatur/COMUNICAÇÕES_TAGUATUR.html",
   "tgs_history": [
     {
+      "data": "29/12/2026",
+      "count": 11,
+      "filename": "TGs_TAGUATUR_20261229.txt"
+    },
+    {
       "data": "28/12/2026",
-      "count": 61,
+      "count": 82,
       "filename": "TGs_TAGUATUR_20261228.txt"
     },
     {
@@ -154,44 +159,39 @@
       "data": "29/11/2026",
       "count": 48,
       "filename": "TGs_TAGUATUR_20261129.txt"
-    },
-    {
-      "data": "28/11/2026",
-      "count": 57,
-      "filename": "TGs_TAGUATUR_20261128.txt"
     }
   ],
   "antenas": [
     {
       "nome": "antena1",
       "ip": "172.54.35.101",
-      "status": "offline",
-      "ultimo_ping": "28/12/2026 21:52:07",
-      "ultima_alteracao": "25/12/2026 12:22:15",
-      "detalhes": "Inacessível: HTTPConnectionPool(host='172.54.35.101', port=80): Max retries exceeded with url"
+      "status": "online",
+      "ultimo_ping": "29/12/2026 08:40:54",
+      "ultima_alteracao": "29/12/2026 08:10:56",
+      "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena2",
       "ip": "172.54.35.102",
       "status": "online",
-      "ultimo_ping": "28/12/2026 21:52:11",
-      "ultima_alteracao": "25/12/2026 18:33:05",
+      "ultimo_ping": "29/12/2026 08:40:52",
+      "ultima_alteracao": "29/12/2026 08:10:56",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena3",
       "ip": "172.54.35.103",
       "status": "online",
-      "ultimo_ping": "28/12/2026 21:52:11",
-      "ultima_alteracao": "25/12/2026 12:22:13",
+      "ultimo_ping": "29/12/2026 08:40:52",
+      "ultima_alteracao": "29/12/2026 08:10:56",
       "detalhes": "HTTP 200 OK"
     },
     {
       "nome": "antena4",
       "ip": "172.54.35.104",
       "status": "online",
-      "ultimo_ping": "28/12/2026 21:52:11",
-      "ultima_alteracao": "25/12/2026 12:22:13",
+      "ultimo_ping": "29/12/2026 08:40:52",
+      "ultima_alteracao": "29/12/2026 08:10:56",
       "detalhes": "HTTP 200 OK"
     }
   ]
