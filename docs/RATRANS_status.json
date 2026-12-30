@@ -2,12 +2,12 @@
   "garagem": "RATRANS",
   "online": 72,
   "offline": 4,
-  "last_update": "2026-12-30T14:02:59.106915-03:00",
+  "last_update": "2026-12-30T15:02:59.091717-03:00",
   "panel_url": "ERRO_PUBLICACAO",
   "tgs_history": [
     {
       "data": "30/12/2026",
-      "count": 33,
+      "count": 35,
       "filename": "TGs_RATRANS_20261230.txt"
     },
     {
