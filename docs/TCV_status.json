@@ -2,12 +2,12 @@
   "garagem": "TCV",
   "online": 3,
   "offline": 0,
-  "last_update": "2026-12-31T14:29:33.366021-03:00",
+  "last_update": "2026-12-31T14:59:33.366063-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tcv/COMUNICAÇÕES_TCV.html",
   "tgs_history": [
     {
       "data": "31/12/2026",
-      "count": 2,
+      "count": 3,
       "filename": "TGs_TCV_20261231.txt"
     },
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.141.101",
       "status": "online",
-      "ultimo_ping": "31/12/2026 14:29:33",
+      "ultimo_ping": "31/12/2026 14:59:28",
       "ultima_alteracao": "31/12/2026 02:59:43",
       "detalhes": "HTTP 200 OK"
     },
@@ -174,7 +174,7 @@
       "nome": "antena2",
       "ip": "172.54.141.102",
       "status": "online",
-      "ultimo_ping": "31/12/2026 14:29:29",
+      "ultimo_ping": "31/12/2026 14:59:28",
       "ultima_alteracao": "31/12/2026 13:49:32",
       "detalhes": "HTTP 200 OK"
     }
