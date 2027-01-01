@@ -1,8 +1,8 @@
 {
   "garagem": "TAGUATUR",
-  "online": 50,
+  "online": 51,
   "offline": 3,
-  "last_update": "2027-01-01T02:10:56.978723-03:00",
+  "last_update": "2027-01-01T02:40:56.975535-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/taguatur/COMUNICAÇÕES_TAGUATUR.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.35.101",
       "status": "online",
-      "ultimo_ping": "01/01/2027 02:10:56",
+      "ultimo_ping": "01/01/2027 02:40:54",
       "ultima_alteracao": "29/12/2026 08:10:56",
       "detalhes": "HTTP 200 OK"
     },
@@ -174,7 +174,7 @@
       "nome": "antena2",
       "ip": "172.54.35.102",
       "status": "online",
-      "ultimo_ping": "01/01/2027 02:10:55",
+      "ultimo_ping": "01/01/2027 02:40:54",
       "ultima_alteracao": "31/12/2026 10:45:27",
       "detalhes": "HTTP 200 OK"
     },
@@ -182,7 +182,7 @@
       "nome": "antena3",
       "ip": "172.54.35.103",
       "status": "online",
-      "ultimo_ping": "01/01/2027 02:10:55",
+      "ultimo_ping": "01/01/2027 02:40:54",
       "ultima_alteracao": "29/12/2026 08:10:56",
       "detalhes": "HTTP 200 OK"
     },
@@ -190,7 +190,7 @@
       "nome": "antena4",
       "ip": "172.54.35.104",
       "status": "online",
-      "ultimo_ping": "01/01/2027 02:10:55",
+      "ultimo_ping": "01/01/2027 02:40:54",
       "ultima_alteracao": "29/12/2026 08:10:56",
       "detalhes": "HTTP 200 OK"
     }
