@@ -1,13 +1,13 @@
 {
   "garagem": "VIPER",
-  "online": 124,
+  "online": 123,
   "offline": 1,
-  "last_update": "2027-01-01T09:31:49.470009-03:00",
+  "last_update": "2027-01-01T10:02:45.201022-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/viper/COMUNICAÇÕES_VIPER.html",
   "tgs_history": [
     {
       "data": "01/01/2027",
-      "count": 12,
+      "count": 13,
       "filename": "TGs_VIPER_20270101.txt"
     },
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.12.101",
       "status": "online",
-      "ultimo_ping": "01/01/2027 09:31:46",
+      "ultimo_ping": "01/01/2027 10:02:44",
       "ultima_alteracao": "14/12/2026 08:31:49",
       "detalhes": "HTTP 200 OK"
     },
@@ -174,7 +174,7 @@
       "nome": "antena2",
       "ip": "172.54.12.102",
       "status": "online",
-      "ultimo_ping": "01/01/2027 09:31:45",
+      "ultimo_ping": "01/01/2027 10:02:43",
       "ultima_alteracao": "14/12/2026 08:31:49",
       "detalhes": "HTTP 200 OK"
     },
@@ -182,7 +182,7 @@
       "nome": "antena3",
       "ip": "172.54.12.103",
       "status": "online",
-      "ultimo_ping": "01/01/2027 09:31:48",
+      "ultimo_ping": "01/01/2027 10:02:41",
       "ultima_alteracao": "14/12/2026 08:31:49",
       "detalhes": "HTTP 200 OK"
     }
