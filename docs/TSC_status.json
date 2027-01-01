@@ -2,7 +2,7 @@
   "garagem": "TSC",
   "online": 2,
   "offline": 0,
-  "last_update": "2027-01-01T05:17:45.689823-03:00",
+  "last_update": "2027-01-01T05:47:45.682859-03:00",
   "panel_url": "https://monitoramentov3lan.github.io/tsc/COMUNICAÇÕES_TSC.html",
   "tgs_history": [
     {
@@ -166,7 +166,7 @@
       "nome": "antena1",
       "ip": "172.54.133.101",
       "status": "online",
-      "ultimo_ping": "01/01/2027 05:17:45",
+      "ultimo_ping": "01/01/2027 05:47:42",
       "ultima_alteracao": "28/12/2026 22:17:45",
       "detalhes": "HTTP 200 OK"
     }
